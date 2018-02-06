@@ -12,7 +12,7 @@ A selection of mididings scripts:
 * [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
 * [http://www.rncbc.org/drupal/node/1787 Novation Launchkey]
 * https://github.com/m4773rcl0ud/launchpaddings - Novation LaunchPadS
-* [https://github.com/Excds/seq24-launchpad-mapper/blob/master/seq24-launchpad-mapper.py seq24-launchpad-mapper.py]
+* https://github.com/Excds/seq24-launchpad-mapper
 
 Related programs:
 * [http://trac.chrisarndt.de/code/wiki/WebDings WebDings] - web interface for controlling ​mididings via OSC, similar to the livedings GUI included with mididings, but based on web technology and running in modern browsers.
