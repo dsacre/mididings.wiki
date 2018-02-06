@@ -2,7 +2,7 @@ Welcome to the mididings wiki!
 
 * [http://dsacre.github.io/mididings/doc Documentation]
 
-An initial dump of mididings example scripts.
+A selection of mididings scripts:
 * https://github.com/dsacre/mididings/blob/master/doc/examples
 * https://github.com/orlammd/Sebkha-Chott_Setup
 * https://github.com/orlammd/PlagiatSetup
