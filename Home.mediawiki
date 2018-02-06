@@ -10,7 +10,7 @@ A selection of mididings scripts:
 * [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha onetouch alike]
 * [https://pastebin.com/T1RdAaBW mididings-midi-osc.py] - with Non Mixer ([https://forum.level1techs.com/t/kde-neon-linux-daw-setup/113258 about])
 * [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
-* [http://www.rncbc.org/drupal/node/1787 Novation Launchkey]
+* [http://www.rncbc.org/drupal/node/1787 Novation Launchkey to Qtractor]
 * https://github.com/m4773rcl0ud/launchpaddings - Novation LaunchPadS
 * https://github.com/Excds/seq24-launchpad-mapper
 
