@@ -1,0 +1,18 @@
+Welcome to the mididings wiki!
+
+* [http://dsacre.github.io/mididings/doc Documentation]
+
+An initial dump of mididings example scripts.
+* https://github.com/dsacre/mididings/blob/master/doc/examples
+* https://github.com/orlammd/Sebkha-Chott_Setup
+* https://github.com/orlammd/PlagiatSetup
+* https://github.com/stefets/live-config
+* [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha onetouch alike]
+* [https://pastebin.com/T1RdAaBW mididings-midi-osc.py] - with Non Mixer ([https://forum.level1techs.com/t/kde-neon-linux-daw-setup/113258 about])
+* [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
+* [http://www.rncbc.org/drupal/node/1787 Novation Launchkey]
+* https://github.com/m4773rcl0ud/launchpaddings - Novation LaunchPadS
+* [https://github.com/Excds/seq24-launchpad-mapper/blob/master/seq24-launchpad-mapper.py seq24-launchpad-mapper.py]
+
+Related programs:
+* [http://trac.chrisarndt.de/code/wiki/WebDings WebDings] - web interface for controlling ​mididings via OSC, similar to the livedings GUI included with mididings, but based on web technology and running in modern browsers.
