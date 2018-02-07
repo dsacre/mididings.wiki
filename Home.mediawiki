@@ -20,4 +20,4 @@ Related programs:
 * [http://trac.chrisarndt.de/code/wiki/WebDings WebDings] - web interface for controlling ​mididings via OSC, similar to the livedings GUI included with mididings, but based on web technology and running in modern browsers.
 
 Google groups:
-* https://groups.google.com/forum/#!forum/mididings
+* [https://groups.google.com/forum/#!forum/mididings]
