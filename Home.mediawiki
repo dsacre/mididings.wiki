@@ -5,7 +5,7 @@ Scripts and snippets:
 * [https://github.com/dsacre/mididings/blob/master/doc/examples included mididings examples]
 * [https://pastebin.com/T1RdAaBW mididings-midi-osc.py] - Korg nanoKONTROL2 to Non Mixer ([https://forum.level1techs.com/t/kde-neon-linux-daw-setup/113258 about])
 * [http://www.rncbc.org/drupal/node/1787 Novation Launchkey to Qtractor]
-* https://github.com/m4773rcl0ud/launchpaddings - Novation LaunchPadS
+* https://github.com/m4773rcl0ud/launchpaddings - Novation Launchpad S
 * https://github.com/Excds/seq24-launchpad-mapper
 * [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
 * [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha One Touch chord alike]
