@@ -10,6 +10,8 @@ Scripts and snippets:
 * [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
 * [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha One Touch chord alike]
 * [https://gist.github.com/MaurizioB/260d831fb5ebcc666130368e027c1529 Scene switch callback support]
+* https://github.com/jean-emmanuel/midi2osc
+* https://github.com/jean-emmanuel/midivirtualdevice - ALSA MIDI for python-pyo
 
 Larger setups:
 * https://github.com/orlammd/Sebkha-Chott_Setup
