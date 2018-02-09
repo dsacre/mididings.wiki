@@ -20,6 +20,9 @@ Larger setups:
 * https://github.com/stefets/live-config
 * https://github.com/noedigcode/mididings
 
+Videos:
+* [https://www.youtube.com/watch?v=p2CsRZoatc8 Tobi Wulff: Control All Your Programs with MIDI Controllers] @ Kiwi PyCon 2014
+
 Related programs:
 * [http://trac.chrisarndt.de/code/wiki/WebDings WebDings] - web interface for controlling ​mididings via OSC, similar to the livedings GUI included with mididings, but based on web technology and running in modern browsers.
 
