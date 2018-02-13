@@ -8,7 +8,6 @@ Scripts and snippets:
 * [http://www.rncbc.org/drupal/node/1787 Novation Launchkey to Qtractor]
 * https://github.com/m4773rcl0ud/launchpaddings - Novation Launchpad S
 * https://github.com/Excds/seq24-launchpad-mapper
-* [https://groups.google.com/d/msg/mididings/HDA3e07tUlo/xqj4qdkEBQAJ Chord generation]
 * [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha One Touch chord alike]
 * [https://gist.github.com/MaurizioB/260d831fb5ebcc666130368e027c1529 Scene switch callback support]
 * https://github.com/jean-emmanuel/midi2osc
