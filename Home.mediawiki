@@ -12,7 +12,7 @@ Scripts and snippets:
 * [https://gist.github.com/MaurizioB/260d831fb5ebcc666130368e027c1529 Scene switch callback support]
 * https://github.com/jean-emmanuel/midi2osc
 * https://github.com/jean-emmanuel/midivirtualdevice - ALSA MIDI for python-pyo
-* [https://github.com/webpolis/mididings-arpeggiator - Mididings Arpeggiator]
+* [https://github.com/webpolis/mididings-arpeggiator Mididings Arpeggiator]
 
 Larger setups:
 * https://github.com/orlammd/Sebkha-Chott_Setup
