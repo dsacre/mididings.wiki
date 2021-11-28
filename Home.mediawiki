@@ -15,16 +15,16 @@ Scripts and snippets:
 * [https://github.com/webpolis/mididings-arpeggiator Mididings Arpeggiator] (Don't work with stable 20120419)
 
 Larger setups:
+* https://github.com/stefets/live-config - A MIDIDINGS script with plugins for mpg123, hue philips, requests
 * https://github.com/orlammd/Sebkha-Chott_Setup
 * https://github.com/orlammd/PlagiatSetup
-* https://github.com/stefets/live-config
 * https://github.com/noedigcode/mididings
+
+Web interface:
+* [https://github.com/stefets/flaskdings flaskdings] An API and UI for MIDIDINGS powered by Flask, supporting WebSockets and OSC.
 
 Videos:
 * [https://www.youtube.com/watch?v=p2CsRZoatc8 Tobi Wulff: Control All Your Programs with MIDI Controllers] @ Kiwi PyCon 2014
-
-Related programs:
-* [http://trac.chrisarndt.de/code/wiki/WebDings WebDings] - web interface for controlling ​mididings via OSC, similar to the livedings GUI included with mididings, but based on web technology and running in modern browsers.
 
 Google groups:
 * [https://groups.google.com/forum/#!forum/mididings]
