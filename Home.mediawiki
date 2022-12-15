@@ -15,7 +15,7 @@ Scripts and snippets:
 * [https://github.com/webpolis/mididings-arpeggiator Mididings Arpeggiator] (Don't work with stable 20120419)
 
 Larger setups:
-* https://github.com/stefets/live-config - A MIDIDINGS script with plugins for mpg123, hue philips, requests
+* https://github.com/stefets/live-config - A MIDIDINGS script with plugins for mpg123, hue philips, spotify, requests
 * https://github.com/orlammd/Sebkha-Chott_Setup
 * https://github.com/orlammd/PlagiatSetup
 * https://github.com/noedigcode/mididings
