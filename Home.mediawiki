@@ -1,5 +1,5 @@
 Community fork, the most accurate and up to date version of mididings
-* [https://github.com/mididings] - version 2023
+* [https://github.com/mididings]
 
 
 Welcome to the mididings wiki! Please feel free to add links to the lists below.
