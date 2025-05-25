@@ -1,34 +1,11 @@
-Community fork, the most accurate and up to date version of mididings
-* [https://github.com/mididings]
+== 📦 Legacy mididings Wiki Moved ==
 
+The '''legacy mididings Wiki''' has been moved to a new repository for archival and reference purposes.
 
-Welcome to the mididings wiki! Please feel free to add links to the lists below.
-* [http://dsacre.github.io/mididings/doc Documentation]
+→ '''New Location:''' [https://github.com/mididings/mididings/wiki]
 
-Scripts and snippets:
-* [https://github.com/dsacre/mididings/blob/master/doc/examples included mididings examples]
-* [http://leyoy.free.fr/mididings_jack_transport.py.txt mididings_jack_transport.py]
-* [https://pastebin.com/T1RdAaBW mididings-midi-osc.py] - Korg nanoKONTROL2 to Non Mixer ([https://forum.level1techs.com/t/kde-neon-linux-daw-setup/113258 about])
-* [http://www.rncbc.org/drupal/node/1787 Novation Launchkey to Qtractor]
-* https://github.com/m4773rcl0ud/launchpaddings - Novation Launchpad S
-* https://github.com/Excds/seq24-launchpad-mapper
-* [https://linuxmusicians.com/viewtopic.php?t=14877 Yamaha One Touch chord alike]
-* [https://gist.github.com/MaurizioB/260d831fb5ebcc666130368e027c1529 Scene switch callback support]
-* https://github.com/jean-emmanuel/midi2osc
-* https://github.com/jean-emmanuel/midivirtualdevice - ALSA MIDI for python-pyo
-* [https://github.com/webpolis/mididings-arpeggiator Mididings Arpeggiator] (Don't work with stable 20120419)
+Please update your bookmarks and refer to the new repository for all historical documentation.
 
-Larger setups:
-* https://github.com/stefets/live-config - A MIDIDINGS script with plugins for mpg123, hue philips, spotify, requests
-* https://github.com/orlammd/Sebkha-Chott_Setup
-* https://github.com/orlammd/PlagiatSetup
-* https://github.com/noedigcode/mididings
+----
 
-Web interface:
-* [https://github.com/stefets/flaskdings flaskdings] An API and UI for MIDIDINGS powered by Flask, supporting WebSockets and OSC.
-
-Videos:
-* [https://www.youtube.com/watch?v=p2CsRZoatc8 Tobi Wulff: Control All Your Programs with MIDI Controllers] @ Kiwi PyCon 2014
-
-Google groups:
-* [https://groups.google.com/forum/#!forum/mididings]
+For the latest version of mididings and up-to-date documentation, please visit the main repository.
